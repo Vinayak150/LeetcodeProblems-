@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2463-minimum-total-distance-traveled](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2463-minimum-total-distance-traveled) |
@@ -441,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1980-find-unique-binary-string](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/1980-find-unique-binary-string) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2295-replace-elements-in-an-array](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2295-replace-elements-in-an-array) |
 | [2540-minimum-common-value](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2540-minimum-common-value) |
 | [2615-sum-of-distances](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2615-sum-of-distances) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -871,6 +873,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2069-walking-robot-simulation-ii](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2069-walking-robot-simulation-ii) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2295-replace-elements-in-an-array](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2295-replace-elements-in-an-array) |
 | [2751-robot-collisions](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2751-robot-collisions) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Vinayak150/LeetcodeProblems-/tree/master/3069-distribute-elements-into-two-arrays-i) |
